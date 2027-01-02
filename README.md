@@ -25,6 +25,7 @@
 | [0219-contains-duplicate-ii](https://github.com/mdshahid77/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/mdshahid77/leetcode/tree/master/0268-missing-number) |
 | [0904-fruit-into-baskets](https://github.com/mdshahid77/leetcode/tree/master/0904-fruit-into-baskets) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mdshahid77/Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahid77/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
@@ -53,6 +54,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mdshahid77/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/mdshahid77/Practice/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/mdshahid77/leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
